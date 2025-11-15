@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anusha - Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<!-- Your CSS file -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar fade-in">
+  <div class="navbar-brand">Anusha</div>
+  <div>
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="fade-in">
+  <div>
+    <img src="generated-image.jpg.png" alt="Anusha">
+    <h1>Hi, I’m <span style="color:#087075;">Anusha</span></h1>
+    <p>B.Tech Student • Web Developer • Programmer</p>
+    <!-- Social Links -->
+    <div>
+      <a href="https://github.com/thatikayalaanusha6" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/anusha-thatikayala-122435383" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section-box fade-in">
+  <h2>About Me</h2>
+  <p>
+    Hi, I am <strong>Anusha</strong>, currently pursuing <strong>B.Tech at CJITS</strong>.
+    I am passionate about <strong>Web Development, Java, and JavaScript</strong>.
+    I enjoy building creative projects and improving my programming skills.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section-box fade-in">
+  <h2>My Skills</h2>
+  <div class="skill-box">
+    <div class="skill-item"><i class="fab fa-html5"></i><p>HTML</p></div>
+    <div class="skill-item"><i class="fab fa-css3-alt"></i><p>CSS</p></div>
+    <div class="skill-item"><i class="fab fa-js"></i><p>JavaScript</p></div>
+    <div class="skill-item"><i class="fab fa-java"></i><p>Java</p></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section-box fade-in">
+  <h2>My Projects</h2>
+
+  <div class="project-card">
+    <img src="clapswitchclap.jpg" alt="Clap Switch">
+    <div class="project-overlay">
+      <strong>Clap Switch</strong><br>Turns devices on/off using sound.
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="IR.jpg" alt="IR Remote Control">
+    <div class="project-overlay">
+      <strong>IR Remote Control</strong><br>Controls motors using IR signals.
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="Land.jpg" alt="Landslide Detection">
+    <div class="project-overlay">
+      <strong>Landslide Detection</strong><br>Early detection and prevention system.
+    </div>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section-box fade-in">
+  <h2>Contact Me</h2>
+  <form action="mailto:thatikayalaanusha6@gmail.com" method="post">
+    <input type="text" placeholder="Your Name" required><br><br>
+    <input type="email" placeholder="Your Email" required><br><br>
+    <textarea rows="5" placeholder="Your Message" required></textarea><br>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- SCROLL TO TOP BUTTON -->
+<button id="scrollBtn">↑</button>
+
+<script>
+const scrollBtn = document.getElementById("scrollBtn");
+
+window.addEventListener("scroll", () => {
+  scrollBtn.style.display = window.scrollY > 200 ? "block" : "none";
+});
+
+scrollBtn.onclick = () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
+</script>
+
+</body>
+</html>
